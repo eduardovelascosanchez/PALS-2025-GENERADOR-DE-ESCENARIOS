@@ -9,12 +9,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0e1420;--panel:#151d2c;--panel2:#1c2740;--line:#26324a;
-  --ink:#e8edf6;--muted:#8ea3c4;--faint:#5f77a0;
-  --teal:#12b3a6;--teal-d:#0c7d76;--deep:#0b2a3a;
-  --red:#e5484d;--red-d:#b03035;--amber:#f5a524;--green:#39d98a;
-  --cyan:#22d3ee;--yellow:#facc15;--white:#f2f6ff;--purple:#a78bfa;
-  --r:12px;--sh:0 8px 30px rgba(0,0,0,.35);
+  --bg:#0f0a1e;--panel:#17102e;--panel2:#1f1540;--line:#30205a;
+  --ink:#f5f0ff;--muted:#a896d0;--faint:#6e5c9e;
+  --teal:#9333ea;--teal-d:#7e22ce;--deep:#0a0615;
+  --red:#f87171;--red-d:#dc2626;--amber:#fbbf24;--green:#4ade80;
+  --cyan:#c4b5fd;--yellow:#fde047;--white:#f8f4ff;--purple:#e9d5ff;
+  --r:12px;--sh:0 8px 40px rgba(0,0,0,.6);
   --mono:'JetBrains Mono',ui-monospace,monospace;
   --disp:'Barlow Semi Condensed',system-ui,sans-serif;
   --body:'Inter',system-ui,sans-serif;
@@ -100,7 +100,7 @@ input[type=range]{width:100%;accent-color:var(--teal)}
 .sc.is-truco:hover{border-color:var(--red)}
 .sc .cat-badge{font-size:.66rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:3px 8px;border-radius:6px;display:inline-block}
 .sc h4{margin:8px 0 5px;font-size:1rem}
-.cat-badge.resp{background:#22d3ee1a;color:#7de3f4}
+.cat-badge.resp{background:#7c3aed1a;color:#a78bfa}
 .cat-badge.choque{background:#f5a5241a;color:#f6c877}
 .cat-badge.arritmia{background:#a78bfa1a;color:#c4b1fa}
 .cat-badge.paro{background:#e5484d1a;color:#f2999b}
@@ -115,8 +115,8 @@ th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);verti
 th{font-family:var(--disp);color:var(--muted);font-weight:600;font-size:.76rem;text-transform:uppercase;letter-spacing:.05em}
 
 /* ── MONITOR ── */
-.monitor{background:#04070e;border:1px solid #1a2740;border-radius:14px;overflow:hidden;font-family:var(--mono);box-shadow:0 0 0 1px #0af1,inset 0 0 40px rgba(0,0,0,.3)}
-.mon-topbar{display:flex;justify-content:space-between;align-items:center;padding:6px 14px;background:#090f1c;border-bottom:1px solid #14213a;gap:10px}
+.monitor{background:#06031a;border:1px solid #3b1d6e;border-radius:14px;overflow:hidden;font-family:var(--mono);box-shadow:0 0 0 1px #9333ea22,0 0 40px rgba(120,40,220,.12),inset 0 0 60px rgba(100,20,180,.08)}
+.mon-topbar{display:flex;justify-content:space-between;align-items:center;padding:6px 14px;background:#0d0720;border-bottom:1px solid #2a1255;gap:10px}
 .mon-topbar .pt{font-family:var(--disp);color:#cfe0ff;font-weight:600;font-size:.88rem}
 .mon-topbar .clk{color:var(--green);font-size:.9rem;font-weight:800;font-family:var(--mono)}
 .alarm-banner{display:none;padding:5px 14px;font-family:var(--mono);font-weight:800;font-size:.8rem;letter-spacing:.08em;text-align:center}
@@ -128,12 +128,12 @@ th{font-family:var(--disp);color:var(--muted);font-weight:600;font-size:.76rem;t
 .mon-body{display:grid;grid-template-columns:1fr 200px}
 @media(max-width:700px){.mon-body{grid-template-columns:1fr}}
 .traces{border-right:1px solid #14213a}
-.trace{position:relative;border-bottom:1px solid #0d1829;height:90px}
+.trace{position:relative;border-bottom:1px solid #1e1040;height:90px}
 .trace canvas{display:block;width:100%;height:90px}
 .trace .tlab{position:absolute;left:8px;top:5px;font-size:.68rem;font-weight:700;letter-spacing:.04em}
 .nums{display:flex;flex-direction:column}
-.num{padding:7px 10px;border-bottom:1px solid #0d1829;flex:1;display:flex;flex-direction:column;justify-content:center;transition:background .3s}
-.num .k{font-size:.6rem;color:#4a6280;letter-spacing:.07em;font-weight:700;text-transform:uppercase}
+.num{padding:7px 10px;border-bottom:1px solid #1e1040;flex:1;display:flex;flex-direction:column;justify-content:center;transition:background .3s}
+.num .k{font-size:.6rem;color:#5a4888;letter-spacing:.07em;font-weight:700;text-transform:uppercase}
 .vrow{display:flex;align-items:baseline;gap:5px}
 .num .v{font-size:1.85rem;font-weight:800;line-height:1;font-family:var(--mono);letter-spacing:-.02em}
 .num .trend{font-size:.88rem;font-weight:800;font-family:var(--mono)}
@@ -149,7 +149,7 @@ th{font-family:var(--disp);color:var(--muted);font-weight:600;font-size:.76rem;t
 .num.alarm-warn{animation:numAlmW 1s infinite;border-top:1px solid var(--amber)}
 .num.alarm-crit .v{color:var(--red)!important}
 .num.alarm-warn .v{color:var(--amber)!important}
-.mon-rtag{font-family:var(--disp);font-weight:700;font-size:.8rem;padding:4px 9px;border-radius:6px;background:#0a1220;color:#cfe0ff;border:1px solid #17253f;white-space:nowrap}
+.mon-rtag{font-family:var(--disp);font-weight:700;font-size:.8rem;padding:4px 9px;border-radius:6px;background:#140a2e;color:#e9d5ff;border:1px solid #3d1e70;white-space:nowrap}
 .mon-rtag.danger{color:#ffa5a7;border-color:#5a2327;background:#2a0e10}
 
 /* ── SIM CONTROLS ── */
@@ -160,13 +160,13 @@ th{font-family:var(--disp);color:var(--muted);font-weight:600;font-size:.76rem;t
 
 /* ── METRONOME ── */
 .metro{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px}
-.beat-ring{width:66px;height:66px;border-radius:50%;margin:4px auto 10px;background:#04070e;border:2px solid var(--line);display:grid;place-items:center;font-family:var(--mono);font-weight:800;font-size:1rem;color:var(--muted);transition:.06s}
+.beat-ring{width:66px;height:66px;border-radius:50%;margin:4px auto 10px;background:#0a0520;border:2px solid var(--line);display:grid;place-items:center;font-family:var(--mono);font-weight:800;font-size:1rem;color:var(--muted);transition:.06s}
 .beat-ring.flash{background:var(--red-d);border-color:var(--red);color:#fff;transform:scale(1.07)}
 .bpm-val{font-family:var(--mono);font-weight:800;font-size:1.55rem;color:var(--red)}
 
 /* ── LOG ── */
-.log{background:#03060c;border:1px solid var(--line);border-radius:9px;padding:8px;max-height:220px;overflow:auto;font-family:var(--mono);font-size:.76rem}
-.log .le{padding:3px 4px;border-bottom:1px solid #0b1528;display:flex;gap:8px}
+.log{background:#060215;border:1px solid var(--line);border-radius:9px;padding:8px;max-height:220px;overflow:auto;font-family:var(--mono);font-size:.76rem}
+.log .le{padding:3px 4px;border-bottom:1px solid #1a0e38;display:flex;gap:8px}
 .log .le .ts{color:var(--green);flex:none;font-weight:700}
 .log .le.crit .ms{color:var(--amber)}
 .log .le.rhythm .ms{color:var(--cyan)}
@@ -193,7 +193,7 @@ th{font-family:var(--disp);color:var(--muted);font-weight:600;font-size:.76rem;t
 .rub-item .txt{flex:1}
 .rub-item .txt small{color:var(--muted)}
 .scorebar{height:10px;background:var(--panel2);border-radius:6px;overflow:hidden;border:1px solid var(--line)}
-.scorebar>i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--green));transition:width .4s}
+.scorebar>i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--purple));transition:width .4s}
 
 /* ── HISTORY ── */
 .hist-row{cursor:pointer}
@@ -233,6 +233,31 @@ ul.tight li{margin:.2em 0}
   .pr-verdict{border:2px solid #333;padding:8px;border-radius:6px;margin-top:12px;font-weight:bold}
   *{color:#111!important;background:#fff!important;border-color:#ccc!important}
 }
+
+/* ── PURPLE THEME ENHANCEMENTS ── */
+body{background:radial-gradient(ellipse 80% 60% at 50% 0%,#2a0f5a18 0%,transparent 70%),var(--bg)}
+header.top{border-bottom-color:#30205a;background:linear-gradient(180deg,#0f0a1ef8 0%,#0f0a1eea 100%)}
+nav.tabs{border-bottom-color:#30205a}
+.card{background-image:linear-gradient(180deg,rgba(147,51,234,0.05) 0%,transparent 28%)}
+.card:hover{border-color:#401a70}
+.btn.primary{background:linear-gradient(135deg,var(--teal-d),var(--teal));border-color:var(--teal)}
+.btn.primary:hover{background:linear-gradient(135deg,var(--teal),#a855f7);box-shadow:0 0 22px rgba(147,51,234,0.55)}
+.btn:hover{border-color:var(--teal);box-shadow:0 0 12px rgba(147,51,234,0.2)}
+nav.tabs button.active{background:linear-gradient(135deg,var(--teal-d),var(--teal))}
+.sc:hover{box-shadow:0 4px 24px rgba(147,51,234,0.25);border-color:#7e22ce}
+.sc.is-truco:hover{box-shadow:0 4px 24px rgba(220,38,38,0.2)}
+.monitor{border-color:#3b1d6e;box-shadow:0 0 0 1px #9333ea20,0 8px 40px rgba(100,20,200,.25)}
+.trace canvas{image-rendering:crisp-edges}
+.mon-rtag{border-color:#3d1e70;background:#140a2e}
+.mon-rtag.danger{border-color:#5a2327;background:#2a0e10}
+input[type=range]{accent-color:var(--teal)}
+input[type=range]::-webkit-slider-thumb{box-shadow:0 0 8px var(--teal)}
+select:focus,input:focus,textarea:focus{box-shadow:0 0 0 3px rgba(147,51,234,0.18)}
+.badge-trk{background:linear-gradient(135deg,#5c0f10,#3a0a0b)}
+.eyebrow{text-shadow:0 0 20px rgba(147,51,234,0.6)}
+.truco-banner{background:linear-gradient(90deg,#5c0f10,#3a0a0b)}
+.brand img{filter:drop-shadow(0 0 8px rgba(147,51,234,0.4))}
+
 </style>
 </head>
 <body>
@@ -270,7 +295,7 @@ ul.tight li{margin:.2em 0}
 <!-- ═══════════════════ INICIO ═══════════════════ -->
 <section class="view active" id="inicio">
   <div class="wrap">
-    <div class="card" style="background:linear-gradient(135deg,#12283a 0%,#151d2c 65%)">
+    <div class="card" style="background:linear-gradient(135deg,#3b0764 0%,#17102e 65%)">
       <div class="eyebrow">Plataforma v2 para instructores PALS</div>
       <h1 style="font-size:1.85rem;margin-top:6px">Monitor en vivo · 21 escenarios · Escenarios Truco<br>Historial con localStorage · Exportación PDF</h1>
       <p class="muted small" style="max-width:760px">Herramienta para instructores y facilitadores de la red <b>EDUVESA</b> durante simulaciones del curso <b>Pediatric Advanced Life Support</b>. El monitor muestra trazos animados y números con deriva fisiológica en tiempo real, alarmas audiovisuales y flechas de tendencia. Los <span style="color:#ffa5a7">Escenarios Truco</span> ponen a prueba el juicio clínico con trampas educativas con revelación dramática.</p>
@@ -454,7 +479,7 @@ ul.tight li{margin:.2em 0}
             <div class="row" style="margin-top:10px;flex-wrap:wrap">
               <button class="btn sm" onclick="logAct('Solicitó ayuda / activó equipo de respuesta')">Pide ayuda</button>
               <button class="btn sm" onclick="logAct('Inició RCP de alta calidad')">Inicia RCP</button>
-              <button class="btn sm" onclick="logAct('Descarga administrada')">Descarga</button>
+              <button class="btn sm" onclick="ccrfShock()">⚡ Descarga</button>
               <button class="btn sm" onclick="logAct('Fármaco administrado')">Fármaco</button>
               <button class="btn sm" onclick="logAct('Reevaluó al paciente')">Reevalúa</button>
               <button class="btn sm" onclick="logAct('Acceso IV/IO obtenido')">Acceso IV/IO</button>
@@ -508,6 +533,201 @@ ul.tight li{margin:.2em 0}
           </div>
         </div>
       </div>
+        <!-- ══════════ FRACCIÓN DE COMPRESIÓN TORÁCICA ══════════ -->
+        <div class="card" id="ccfCard" style="margin-top:14px;border-color:#3b1d6e;background-image:linear-gradient(180deg,rgba(147,51,234,0.09) 0%,transparent 35%)">
+
+          <!-- HEADER -->
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px">
+            <div>
+              <div class="eyebrow">Calidad de RCP · AHA/AAP 2025</div>
+              <h3 style="margin:2px 0">Fracción de Compresión Torácica</h3>
+              <div style="font-size:.73rem;color:var(--muted)">Medición por ciclos de 2 min · Meta ≥80 % · <span class="verify">verificar vs. AHA 2025</span></div>
+            </div>
+            <div id="ccfAvgBadge" style="font-family:var(--mono);font-weight:800;font-size:.85rem;padding:6px 13px;border-radius:9px;border:1px solid var(--line);color:var(--muted);background:var(--panel2);white-space:nowrap">
+              Sin mediciones
+            </div>
+          </div>
+
+          <!-- CHIPS DE HISTORIAL M1–M5 -->
+          <div class="row" style="gap:7px;margin-bottom:14px;flex-wrap:wrap" id="ccfChips">
+            <!-- renderizado por JS -->
+          </div>
+
+          <!-- ════ IDLE ════ -->
+          <div id="ccfIdle" style="text-align:center;padding:22px 10px">
+            <div style="font-size:3rem;margin-bottom:10px">🫀</div>
+            <div style="font-family:var(--disp);font-size:1.1rem;font-weight:700;margin-bottom:7px;color:var(--ink)">Sistema de medición FCT — ciclos de 2 minutos</div>
+            <p class="small muted" style="max-width:400px;margin:0 auto 16px">
+              Activa el metrónomo o presiona el botón para iniciar el ciclo de 2 minutos.<br>
+              Al terminar se mostrará la Fracción de Compresión Torácica medida.
+            </p>
+            <button class="btn primary" onclick="ccrfStart()" style="font-size:1rem;padding:11px 24px">▶ Iniciar medición</button>
+          </div>
+
+          <!-- ════ RUNNING ════ -->
+          <div id="ccfRunning" style="display:none">
+
+            <!-- Cuenta regresiva grande -->
+            <div style="margin-bottom:14px">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px">
+                <div style="font-size:.7rem;color:var(--muted);text-transform:uppercase;font-weight:700;letter-spacing:.05em">Tiempo restante en ciclo</div>
+                <div id="ccfCycLabel" style="font-size:.75rem;font-family:var(--mono);font-weight:700;color:var(--muted)">MEDICIÓN 1/5</div>
+              </div>
+
+              <!-- Timer central -->
+              <div style="text-align:center;margin-bottom:8px">
+                <div id="ccfTimer" style="font-family:var(--mono);font-size:4rem;font-weight:800;line-height:1;color:#4ade80;transition:color .4s;letter-spacing:-.02em">2:00</div>
+              </div>
+
+              <!-- Barra de progreso (se vacía) -->
+              <div style="height:12px;background:var(--panel2);border-radius:7px;overflow:hidden;border:1px solid var(--line)">
+                <div id="ccfProgBar" style="height:100%;width:100%;background:linear-gradient(90deg,var(--teal),#4ade80);border-radius:7px;transition:width .9s linear"></div>
+              </div>
+            </div>
+
+            <!-- Gauge + Stats en grid -->
+            <div style="display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;margin-bottom:12px">
+
+              <!-- SVG Gauge circular (r=50, circ=314.16) -->
+              <svg viewBox="0 0 120 120" width="108" height="108" style="display:block;flex:none">
+                <circle cx="60" cy="60" r="50" fill="none" stroke="#1f1540" stroke-width="12"/>
+                <circle cx="60" cy="60" r="50" fill="none" stroke="#4ade80" stroke-width="12"
+                  stroke-dasharray="314.16" stroke-dashoffset="314.16"
+                  stroke-linecap="round" transform="rotate(-90 60 60)"
+                  id="ccfArc" style="transition:stroke-dashoffset .6s ease,stroke .4s ease"/>
+                <text x="60" y="55" text-anchor="middle" dominant-baseline="middle"
+                  font-family="JetBrains Mono,monospace" font-size="28" font-weight="800"
+                  fill="#f5f0ff" id="ccfPct">--</text>
+                <text x="60" y="74" text-anchor="middle"
+                  font-family="JetBrains Mono,monospace" font-size="10" fill="#a896d0">% FCT</text>
+              </svg>
+
+              <!-- 4 cajas de estadísticas -->
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px">
+                <div style="background:#0c3d2a40;border:1px solid #0c3d2a;border-radius:9px;padding:9px 10px">
+                  <div style="font-size:.6rem;color:var(--green);text-transform:uppercase;font-weight:700;letter-spacing:.04em">Compresiones</div>
+                  <div id="ccf_cpT" style="font-family:var(--mono);font-size:1.25rem;font-weight:800;color:var(--green)">0:00</div>
+                </div>
+                <div style="background:#5c0f1030;border:1px solid #5c0f1060;border-radius:9px;padding:9px 10px">
+                  <div style="font-size:.6rem;color:#f87171;text-transform:uppercase;font-weight:700;letter-spacing:.04em">Sin comp.</div>
+                  <div id="ccf_psT" style="font-family:var(--mono);font-size:1.25rem;font-weight:800;color:#f87171">0:00</div>
+                </div>
+                <div style="background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:9px 10px">
+                  <div style="font-size:.6rem;color:var(--muted);text-transform:uppercase;font-weight:700;letter-spacing:.04em">Pausas (n°)</div>
+                  <div id="ccf_pN" style="font-family:var(--mono);font-size:1.25rem;font-weight:800">0</div>
+                </div>
+                <div style="background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:9px 10px">
+                  <div style="font-size:.6rem;color:var(--muted);text-transform:uppercase;font-weight:700;letter-spacing:.04em">Pausa máx.</div>
+                  <div id="ccf_maxP" style="font-family:var(--mono);font-size:1.25rem;font-weight:800">--</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Línea de tiempo del ciclo actual -->
+            <div style="margin-bottom:10px">
+              <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+                <span style="font-size:.65rem;color:var(--muted);text-transform:uppercase;font-weight:700;letter-spacing:.04em">Ciclo actual</span>
+                <span style="font-size:.65rem;color:var(--muted)">
+                  <span style="color:var(--green)">█</span> ON&nbsp;
+                  <span style="color:#f87171">█</span> Pausa&nbsp;
+                  <span style="color:var(--amber)">⚡</span> Descarga
+                </span>
+              </div>
+              <div id="ccfTimeline" style="height:20px;background:var(--panel2);border-radius:6px;border:1px solid var(--line);overflow:hidden;position:relative">
+                <div id="ccfTLHint" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:.63rem;color:var(--faint);font-family:var(--mono)">Esperando compresiones…</div>
+              </div>
+            </div>
+
+            <!-- Alerta de pausa -->
+            <div id="ccfAlert" style="display:none;padding:10px 16px;border-radius:9px;text-align:center;font-family:var(--mono);font-weight:800;font-size:.9rem;border:1px solid;transition:all .3s;margin-bottom:10px">
+              ⏸ PAUSA: <span id="ccfAlertSec" style="font-size:1.5rem;margin:0 4px">0</span>s
+              <span id="ccfAlertLbl" style="font-size:.72rem;font-weight:600;margin-left:6px"></span>
+            </div>
+
+            <!-- Botones de control -->
+            <div class="row" style="gap:8px;margin-bottom:8px">
+              <button class="btn primary" id="ccfBtnOn" onclick="ccrfOn()" style="flex:1;justify-content:center;font-size:.92rem">● Compresiones ON</button>
+              <button class="btn red" id="ccfBtnOff" onclick="ccrfOff()" disabled style="flex:1;justify-content:center;font-size:.92rem;opacity:.4">⏸ Pausa</button>
+              <button class="btn amber" onclick="ccrfShock()" title="Registrar descarga" style="padding:8px 13px;font-size:1.05rem">⚡</button>
+            </div>
+
+            <!-- RESET prominente -->
+            <div style="margin-top:6px;padding-top:10px;border-top:1px dashed var(--line)">
+              <button class="btn red" onclick="ccrfReset()" style="width:100%;justify-content:center;font-size:.92rem;font-weight:700">
+                ↺ RESET — Reiniciar este ciclo de 2 min
+              </button>
+            </div>
+          </div>
+
+          <!-- ════ RESULTADO (al terminar los 2 min) ════ -->
+          <div id="ccfResult" style="display:none">
+            <div id="ccfResTitle" style="font-family:var(--disp);font-size:1.4rem;font-weight:700;text-align:center;margin-bottom:4px">MEDICIÓN 1 — COMPLETADA</div>
+
+            <!-- Resultado grande -->
+            <div style="text-align:center;padding:18px 10px;margin-bottom:14px;background:var(--panel2);border-radius:12px;border:2px solid var(--line)">
+              <div id="ccfResFct" style="font-family:var(--mono);font-size:4.5rem;font-weight:800;line-height:1;color:#4ade80">--</div>
+              <div style="font-size:.9rem;color:var(--muted);font-family:var(--mono);margin-top:4px">% FCT</div>
+              <div id="ccfResLbl" style="font-family:var(--disp);font-size:1.05rem;font-weight:700;margin-top:8px;color:#4ade80">✓ Meta AHA cumplida</div>
+            </div>
+
+            <!-- Stats del ciclo terminado -->
+            <div class="grid g2" style="gap:8px;margin-bottom:14px">
+              <div style="background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:9px 12px">
+                <div style="font-size:.65rem;color:var(--green);text-transform:uppercase;font-weight:700">Con compresiones</div>
+                <div id="ccfResComp" style="font-family:var(--mono);font-size:1.4rem;font-weight:800;color:var(--green)">--</div>
+              </div>
+              <div style="background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:9px 12px">
+                <div style="font-size:.65rem;color:#f87171;text-transform:uppercase;font-weight:700">Sin compresiones</div>
+                <div id="ccfResPause" style="font-family:var(--mono);font-size:1.4rem;font-weight:800;color:#f87171">--</div>
+              </div>
+              <div style="background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:9px 12px">
+                <div style="font-size:.65rem;color:var(--muted);text-transform:uppercase;font-weight:700">N° pausas</div>
+                <div id="ccfResPn" style="font-family:var(--mono);font-size:1.4rem;font-weight:800">--</div>
+              </div>
+              <div style="background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:9px 12px">
+                <div style="font-size:.65rem;color:var(--muted);text-transform:uppercase;font-weight:700">Pausa más larga</div>
+                <div id="ccfResMaxP" style="font-family:var(--mono);font-size:1.4rem;font-weight:800">--</div>
+              </div>
+            </div>
+
+            <!-- Botones de resultado -->
+            <div class="row" style="gap:8px">
+              <button class="btn primary" id="ccfBtnNext" onclick="ccrfStart()" style="flex:1;justify-content:center;font-size:.95rem;padding:11px">
+                ↺ Nueva medición (2/5)
+              </button>
+              <button class="btn ghost" onclick="ccrfSummary()">📊 Resumen</button>
+              <button class="btn ghost" onclick="ccrfExportPDF()">🖨️ PDF</button>
+            </div>
+
+            <!-- RESET total -->
+            <div style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)">
+              <button class="btn ghost sm" onclick="ccrfResetAll()" style="width:100%;justify-content:center;color:var(--muted)">
+                ↺ Reiniciar todo desde cero
+              </button>
+            </div>
+          </div>
+
+          <!-- ════ COMPLETO (5 mediciones) ════ -->
+          <div id="ccfComplete" style="display:none;text-align:center;padding:18px 10px">
+            <div style="font-size:2.5rem;margin-bottom:10px">🏁</div>
+            <div style="font-family:var(--disp);font-size:1.3rem;font-weight:700;margin-bottom:6px">5 MEDICIONES COMPLETADAS</div>
+            <div id="ccfCmpAvg" style="font-family:var(--mono);font-size:3.5rem;font-weight:800;color:#4ade80;margin:10px 0">--</div>
+            <div id="ccfCmpLbl" style="font-weight:700;margin-bottom:16px;color:#4ade80">FCT Promedio Global</div>
+            <div class="row" style="justify-content:center;gap:8px">
+              <button class="btn primary" onclick="ccrfSummary()">📊 Ver resumen completo</button>
+              <button class="btn ghost" onclick="ccrfExportPDF()">🖨️ PDF FCT</button>
+            </div>
+            <div style="margin-top:10px">
+              <button class="btn red" onclick="ccrfResetAll()" style="padding:9px 20px;font-size:.9rem">↺ RESET — Reiniciar todo</button>
+            </div>
+          </div>
+
+          <!-- Nota educativa -->
+          <div style="margin-top:12px;font-size:.72rem;color:var(--faint);line-height:1.65;border-top:1px solid var(--line);padding-top:10px">
+            FCT = tiempo con compresiones ÷ 120 s × 100 · Meta AHA ≥80 % · Pausa individual ≤10 s · Pausa peri-descarga ≤5 s
+          </div>
+        </div>
+        </div>
     </div>
   </div>
 </section>
@@ -1624,7 +1844,7 @@ function rafLoop(now){
   plethPh=(plethPh+dt*bps); if(plethPh>=1)plethPh-=Math.floor(plethPh);
   const pv=pulse?(gauss(plethPh,0.18,1.0,0.06)+gauss(plethPh,0.42,0.35,0.07)-0.2):0;
   const amp=pulse?Math.max(0,(vDisp.spo2||0)-70)/30:0;
-  drawTrace('pleth',pv*amp,'#22d3ee');
+  drawTrace('pleth',pv*amp,'#c4b5fd');
   // Capno
   const rr=vDisp.fr||0; const bpsR=rr/60;
   capnoPh=(capnoPh+dt*bpsR); if(capnoPh>=1)capnoPh-=Math.floor(capnoPh);
@@ -1656,8 +1876,8 @@ function clickTone(){
 }
 function chimeTone(){ensureAudio();const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.frequency.value=880;o.type='sine';g.gain.setValueAtTime(0.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(0.4,audioCtx.currentTime+0.01);g.gain.exponentialRampToValueAtTime(0.0001,audioCtx.currentTime+0.5);o.connect(g).connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+0.55);}
 function setBpm(v){bpm=+v;const el=$('bpmShow');if(el)el.textContent=v;if(metroOn){stopMetro();startMetro();}}
-function startMetro(){ensureAudio();if(audioCtx.state==='suspended')audioCtx.resume();metroOn=true;const btn=$('metroBtn');if(btn){btn.textContent='⏸ Detener';btn.classList.add('red');}clickTone();metroTimer=setInterval(clickTone,60000/bpm);logEvent('Metrónomo RCP iniciado ('+bpm+'/min)','crit');}
-function stopMetro(){metroOn=false;const btn=$('metroBtn');if(btn){btn.textContent='▶ Iniciar';btn.classList.remove('red');}clearInterval(metroTimer);}
+function startMetro(){ensureAudio();if(audioCtx.state==='suspended')audioCtx.resume();metroOn=true;const btn=$('metroBtn');if(btn){btn.textContent='⏸ Detener';btn.classList.add('red');}clickTone();metroTimer=setInterval(clickTone,60000/bpm);logEvent('Metrónomo RCP iniciado ('+bpm+'/min)','crit');ccrfOn();}
+function stopMetro(){metroOn=false;const btn=$('metroBtn');if(btn){btn.textContent='▶ Iniciar';btn.classList.remove('red');}clearInterval(metroTimer);ccrfOff();}
 function metroToggle(){metroOn?stopMetro():startMetro();}
 function cycleToggle(){cycOn=!cycOn;cycStart=performance.now();const btn=$('cycBtn');if(btn){btn.textContent='Ciclo 2 min: '+(cycOn?'on':'off');btn.classList.toggle('primary',cycOn);}}
 
@@ -2046,6 +2266,469 @@ Responde en español, con formato claro. Al inicio de tu respuesta indica: "⚠�
 }
 
 
+
+/* ═══════════════════════════════════════════════════
+   FRACCIÓN DE COMPRESIÓN TORÁCICA (FCT)
+   Ciclos de 2 minutos · Meta AHA ≥80 %
+   ⚠ Verificar vs. Guías AHA/AAP 2025
+═══════════════════════════════════════════════════ */
+
+/* ── Estado global FCT ── */
+const CCRF = {
+  CYCLE_SEC: 120,     // 2 minutos por ciclo
+  MAX_M: 5,           // máximo 5 mediciones
+  state: 'idle',      // idle | running | result | complete
+  mNum: 0,            // número de medición actual (1-5)
+  measurements: [],   // historial [{num,fct,cpSec,psSec,pN,maxP,shocks}]
+
+  // Datos del ciclo activo
+  cycleStart: 0,
+  isComp: false, compStart: 0, compTotal: 0,
+  pauses: [], curPauseStart: 0,
+  shocks: 0, segments: [],
+
+  // Tickers
+  statsTicker: null,
+  cdTicker: null
+};
+
+const CCRF_CIRC = 314.16; // 2*π*50
+
+function ccrfFmt(s) {
+  s = Math.max(0, Math.round(s));
+  return Math.floor(s/60) + ':' + String(s%60).padStart(2,'0');
+}
+
+/* ── Cambiar estado visual ── */
+function ccrfSetUI(s) {
+  CCRF.state = s;
+  ['ccfIdle','ccfRunning','ccfResult','ccfComplete'].forEach(id => {
+    const el = $(id); if (el) el.style.display = 'none';
+  });
+  const map = {idle:'ccfIdle', running:'ccfRunning', result:'ccfResult', complete:'ccfComplete'};
+  const el = $(map[s]); if (el) el.style.display = 'block';
+}
+
+/* ── Iniciar un nuevo ciclo de 2 min ── */
+function ccrfStart() {
+  if (CCRF.state === 'running') return;
+  if (CCRF.mNum >= CCRF.MAX_M) { ccrfSetUI('complete'); return; }
+
+  // Limpiar tickers anteriores
+  clearInterval(CCRF.cdTicker);
+  clearInterval(CCRF.statsTicker);
+
+  CCRF.mNum++;
+  CCRF.cycleStart = Date.now();
+  CCRF.isComp = false; CCRF.compStart = 0; CCRF.compTotal = 0;
+  CCRF.pauses = []; CCRF.curPauseStart = 0; CCRF.shocks = 0; CCRF.segments = [];
+
+  // Actualizar label
+  const lbl = $('ccfCycLabel');
+  if (lbl) lbl.textContent = 'MEDICIÓN ' + CCRF.mNum + '/' + CCRF.MAX_M;
+
+  // Reset visual del gauge
+  const arc = $('ccfArc'), pct = $('ccfPct');
+  if (arc) { arc.setAttribute('stroke-dashoffset', CCRF_CIRC.toFixed(2)); arc.setAttribute('stroke', '#4ade80'); }
+  if (pct) { pct.textContent = '--'; pct.setAttribute('fill', '#f5f0ff'); }
+  ['ccf_cpT','ccf_psT'].forEach(id => { const e=$(id); if(e) e.textContent='0:00'; });
+  ['ccf_pN'].forEach(id => { const e=$(id); if(e) e.textContent='0'; });
+  ['ccf_maxP'].forEach(id => { const e=$(id); if(e) e.textContent='--'; });
+  const tl = $('ccfTimeline');
+  if (tl) tl.innerHTML = '<div id="ccfTLHint" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:.63rem;color:var(--faint);font-family:var(--mono)">Esperando compresiones…</div>';
+  const al = $('ccfAlert'); if (al) al.style.display = 'none';
+
+  ccrfUpdateBtns();
+  ccrfSetUI('running');
+  ccrfUpdateChips();
+
+  // Tickers
+  CCRF.cdTicker    = setInterval(ccrfCdTick, 100);
+  CCRF.statsTicker = setInterval(ccrfStatsTick, 500);
+
+  logEvent('⏱ FCT Medición ' + CCRF.mNum + '/' + CCRF.MAX_M + ' iniciada (2 min)', 'crit');
+}
+
+/* ── Tick de cuenta regresiva (cada 100ms) ── */
+function ccrfCdTick() {
+  const elapsed = (Date.now() - CCRF.cycleStart) / 1000;
+  const remaining = Math.max(0, CCRF.CYCLE_SEC - elapsed);
+  const remSec = Math.ceil(remaining);
+
+  const cd = $('ccfTimer');
+  if (cd) {
+    cd.textContent = Math.floor(remSec/60) + ':' + String(remSec%60).padStart(2,'0');
+    if (remSec <= 10)      cd.style.color = '#f87171';
+    else if (remSec <= 30) cd.style.color = '#fbbf24';
+    else                   cd.style.color = '#4ade80';
+  }
+
+  const bar = $('ccfProgBar');
+  if (bar) bar.style.width = (remaining / CCRF.CYCLE_SEC * 100).toFixed(1) + '%';
+
+  if (remaining <= 0) {
+    clearInterval(CCRF.cdTicker);
+    ccrfFinishCycle();
+  }
+}
+
+/* ── Tick de estadísticas (cada 500ms) ── */
+function ccrfStatsTick() {
+  if (CCRF.state !== 'running') return;
+  const now = Date.now();
+
+  let cpMs = CCRF.compTotal;
+  if (CCRF.isComp) cpMs += (now - CCRF.compStart);
+  const cpSec  = Math.floor(cpMs / 1000);
+
+  const elSec  = Math.min(CCRF.CYCLE_SEC, Math.floor((now - CCRF.cycleStart) / 1000));
+  const psSec  = Math.max(0, elSec - cpSec);
+  const fct    = elSec > 0 ? Math.round(cpSec / elSec * 100) : 0;
+
+  let curPs = 0;
+  if (CCRF.curPauseStart) curPs = Math.floor((now - CCRF.curPauseStart) / 1000);
+  const maxP = CCRF.pauses.length ? Math.max(...CCRF.pauses.map(p => p.dur)) : 0;
+
+  // Gauge
+  const arc = $('ccfArc'), pct = $('ccfPct');
+  if (arc && pct && elSec > 0) {
+    const col = fct >= 80 ? '#4ade80' : fct >= 70 ? '#fbbf24' : '#f87171';
+    arc.setAttribute('stroke-dashoffset', (CCRF_CIRC * (1 - fct/100)).toFixed(2));
+    arc.setAttribute('stroke', col);
+    pct.textContent = fct + '%';
+    pct.setAttribute('fill', col);
+  }
+
+  // Stats
+  const set = (id, v) => { const e=$(id); if(e) e.textContent=v; };
+  set('ccf_cpT', ccrfFmt(cpSec));
+  set('ccf_psT', ccrfFmt(psSec));
+  set('ccf_pN',  CCRF.pauses.length);
+  set('ccf_maxP', maxP > 0 ? ccrfFmt(maxP) + (maxP >= 10 ? ' ⚠' : maxP >= 5 ? ' △' : ' ✓') : '--');
+
+  // Timeline
+  const tl = $('ccfTimeline');
+  if (tl && elSec > 0) {
+    const totalMs = CCRF.CYCLE_SEC * 1000;
+    const segs = [...CCRF.segments];
+    if (CCRF.isComp)         segs.push({type:'comp',  start:CCRF.compStart, end:now});
+    else if (CCRF.curPauseStart) segs.push({type:'pause', start:CCRF.curPauseStart, end:now});
+    let bars = '';
+    for (const sg of segs) {
+      const rs = Math.max(0, (sg.start - CCRF.cycleStart) / totalMs * 100);
+      const rw = Math.min(100-rs, Math.max(0.4, (sg.end - sg.start) / totalMs * 100));
+      const col = sg.type==='comp' ? '#4ade80' : sg.type==='shock' ? '#fbbf24' : '#f87171';
+      bars += `<div style="position:absolute;left:${rs.toFixed(1)}%;width:${rw.toFixed(1)}%;height:100%;background:${col};opacity:${sg.type==='pause'?0.6:0.88}"></div>`;
+    }
+    const hint = $('ccfTLHint');
+    if (segs.length && hint) hint.style.display = 'none';
+    tl.innerHTML = `<div style="position:relative;width:100%;height:100%">${bars}</div>`;
+  }
+
+  // Alerta de pausa
+  const al = $('ccfAlert'), as = $('ccfAlertSec'), albl = $('ccfAlertLbl');
+  if (curPs > 0 && !CCRF.isComp) {
+    if (al) {
+      al.style.display = 'block';
+      if (curPs >= 10)     { al.style.background='#5c0f10'; al.style.borderColor='#f87171'; al.style.color='#ffa5a7'; }
+      else if (curPs >= 5) { al.style.background='#4a2a00'; al.style.borderColor='#fbbf24'; al.style.color='#fde047'; }
+      else                 { al.style.background='#1f1540'; al.style.borderColor='#30205a'; al.style.color='var(--muted)'; }
+    }
+    if (as) as.textContent = curPs;
+    if (albl) albl.textContent = curPs >= 10 ? '⚠ EXCEDE META AHA (≤10 s)' : curPs >= 5 ? '△ Próximo al límite' : '';
+  } else {
+    if (al) al.style.display = 'none';
+  }
+}
+
+/* ── Finalizar ciclo (al llegar a 00:00) ── */
+function ccrfFinishCycle() {
+  clearInterval(CCRF.statsTicker);
+  const now = Date.now();
+
+  // Cerrar segmento activo
+  if (CCRF.isComp) {
+    CCRF.compTotal += (now - CCRF.compStart);
+    CCRF.segments.push({type:'comp', start:CCRF.compStart, end:now});
+    CCRF.isComp = false;
+  }
+  if (CCRF.curPauseStart) {
+    const dur = Math.round((now - CCRF.curPauseStart) / 1000);
+    CCRF.pauses.push({start:CCRF.curPauseStart, end:now, dur});
+    CCRF.segments.push({type:'pause', start:CCRF.curPauseStart, end:now});
+    CCRF.curPauseStart = 0;
+  }
+
+  // Calcular FCT final del ciclo (sobre 120 s totales)
+  const cpSec = Math.floor(CCRF.compTotal / 1000);
+  const psSec = Math.max(0, CCRF.CYCLE_SEC - cpSec);
+  const fct   = Math.round(cpSec / CCRF.CYCLE_SEC * 100);
+  const maxP  = CCRF.pauses.length ? Math.max(...CCRF.pauses.map(p => p.dur)) : 0;
+  const avgP  = CCRF.pauses.length ? Math.round(CCRF.pauses.reduce((a,p)=>a+p.dur,0)/CCRF.pauses.length) : 0;
+
+  const m = {num:CCRF.mNum, fct, cpSec, psSec, pN:CCRF.pauses.length, maxP, avgP, shocks:CCRF.shocks};
+  CCRF.measurements.push(m);
+
+  // Audio
+  chimeTone();
+  setTimeout(()=>chimeTone(), 700);
+  setTimeout(()=>chimeTone(), 1400);
+
+  logEvent('⏹ FCT M' + CCRF.mNum + '/5 — RESULTADO: ' + fct + '% (' + ccrfFmt(cpSec) + '/120s comp.)', 'crit');
+  ccrfUpdateChips();
+  ccrfUpdateAvgBadge();
+  ccrfUpdateBtns();
+
+  // Mostrar pantalla de resultado
+  const col = fct >= 80 ? '#4ade80' : fct >= 70 ? '#fbbf24' : '#f87171';
+  const lbl = fct >= 80 ? '✓ Meta AHA cumplida (≥80%)' : fct >= 70 ? '⚠ Por debajo de la meta' : '✗ Crítico — revisar técnica';
+
+  const set = (id, v, c) => { const e=$(id); if(e){ e.textContent=v; if(c) e.style.color=c; } };
+  set('ccfResTitle', 'MEDICIÓN ' + CCRF.mNum + '/5 — COMPLETADA');
+  set('ccfResFct',  fct + '%', col);
+  set('ccfResLbl',  lbl, col);
+  set('ccfResComp', ccrfFmt(cpSec), '#4ade80');
+  set('ccfResPause',ccrfFmt(psSec), '#f87171');
+  set('ccfResPn',   m.pN);
+  set('ccfResMaxP', maxP > 0 ? ccrfFmt(maxP) + (maxP>=10?' ⚠':maxP>=5?' △':' ✓') : '--', maxP>=10?'#f87171':maxP>=5?'#fbbf24':'#4ade80');
+
+  // Resultado: estilo del recuadro
+  const resBox = document.querySelector('#ccfResult [style*="background:var(--panel2)"]');
+  if (resBox) { resBox.style.borderColor = col; resBox.style.boxShadow = `0 0 20px ${col}33`; }
+
+  // Botón siguiente
+  const btn = $('ccfBtnNext');
+  if (btn) {
+    if (CCRF.mNum >= CCRF.MAX_M) {
+      btn.textContent = '📊 Ver resumen final';
+      btn.onclick = ccrfSummary;
+    } else {
+      btn.textContent = '↺ Nueva medición (' + (CCRF.mNum+1) + '/' + CCRF.MAX_M + ')';
+      btn.onclick = ccrfStart;
+    }
+  }
+
+  if (CCRF.mNum >= CCRF.MAX_M) {
+    // Completado
+    const avg = Math.round(CCRF.measurements.reduce((a,m)=>a+m.fct,0)/CCRF.measurements.length);
+    const ac = avg>=80?'#4ade80':avg>=70?'#fbbf24':'#f87171';
+    set('ccfCmpAvg', avg+'%', ac);
+    set('ccfCmpLbl', avg>=80?'✓ Meta AHA cumplida':avg>=70?'⚠ Por debajo de la meta':'✗ Crítico', ac);
+    ccrfSetUI('complete');
+    ccrfSummary();
+  } else {
+    ccrfSetUI('result');
+  }
+}
+
+/* ── Compresiones ON ── */
+function ccrfOn() {
+  if (CCRF.state === 'idle') ccrfStart();
+  if (CCRF.state !== 'running') return;
+  if (CCRF.isComp) return;
+  const now = Date.now();
+  if (CCRF.curPauseStart) {
+    const dur = Math.round((now - CCRF.curPauseStart) / 1000);
+    CCRF.pauses.push({start:CCRF.curPauseStart, end:now, dur});
+    CCRF.segments.push({type:'pause', start:CCRF.curPauseStart, end:now});
+    CCRF.curPauseStart = 0;
+    logEvent('▶ M' + CCRF.mNum + ': reanudadas (pausa ' + dur + ' s)', 'crit');
+  } else {
+    logEvent('▶ M' + CCRF.mNum + ': compresiones iniciadas', 'crit');
+  }
+  CCRF.compStart = now; CCRF.isComp = true;
+  const h = $('ccfTLHint'); if (h) h.style.display = 'none';
+  ccrfUpdateBtns();
+}
+
+/* ── Compresiones OFF ── */
+function ccrfOff() {
+  if (!CCRF.isComp || CCRF.state !== 'running') return;
+  const now = Date.now();
+  CCRF.compTotal += (now - CCRF.compStart);
+  CCRF.segments.push({type:'comp', start:CCRF.compStart, end:now});
+  CCRF.isComp = false; CCRF.curPauseStart = now;
+  logEvent('⏸ M' + CCRF.mNum + ': compresiones pausadas', 'crit');
+  ccrfUpdateBtns();
+}
+
+/* ── Descarga ── */
+function ccrfShock() {
+  ccrfOff();
+  if (CCRF.state === 'running') {
+    CCRF.shocks++;
+    CCRF.segments.push({type:'shock', start:Date.now(), end:Date.now()});
+  }
+  logAct('⚡ Descarga administrada (pausa peri-shock FCT registrada)');
+  const el = $('ccf_shocks'); if (el) el.textContent = CCRF.shocks;
+}
+
+/* ── Botones ON/OFF ── */
+function ccrfUpdateBtns() {
+  const on = $('ccfBtnOn'), off = $('ccfBtnOff'), r = CCRF.state === 'running';
+  if (on)  { on.disabled  = !r || CCRF.isComp;  on.style.opacity  = (!r || CCRF.isComp)  ? '.4' : '1'; }
+  if (off) { off.disabled = !r || !CCRF.isComp; off.style.opacity = (!r || !CCRF.isComp) ? '.4' : '1'; }
+}
+
+/* ── Chips M1–M5 ── */
+function ccrfUpdateChips() {
+  const el = $('ccfChips'); if (!el) return;
+  let h = '';
+  for (let i = 1; i <= CCRF.MAX_M; i++) {
+    const m = CCRF.measurements.find(x => x.num === i);
+    const cur = CCRF.state === 'running' && i === CCRF.mNum;
+    if (m) {
+      const col = m.fct>=80?'#4ade80':m.fct>=70?'#fbbf24':'#f87171';
+      const bg  = m.fct>=80?'#0c3d2a':m.fct>=70?'#4a2a00':'#3a0a0b';
+      const ico = m.fct>=80?'✓':m.fct>=70?'△':'✗';
+      h += `<div onclick="ccrfShowDetail(${i})" title="Ver detalle medición ${i}" style="background:${bg};border:2px solid ${col};border-radius:10px;padding:5px 12px;font-family:var(--mono);font-weight:700;font-size:.82rem;color:${col};cursor:pointer">M${i}: ${m.fct}% ${ico}</div>`;
+    } else if (cur) {
+      h += `<div style="background:var(--panel2);border:2px solid var(--teal);border-radius:10px;padding:5px 12px;font-family:var(--mono);font-weight:700;font-size:.82rem;color:var(--teal);animation:almPulse 1.5s infinite">M${i}: en curso</div>`;
+    } else {
+      h += `<div style="background:var(--panel2);border:2px solid var(--line);border-radius:10px;padding:5px 12px;font-family:var(--mono);font-weight:700;font-size:.82rem;color:var(--faint)">M${i}: --</div>`;
+    }
+  }
+  el.innerHTML = h;
+}
+
+/* ── Badge promedio ── */
+function ccrfUpdateAvgBadge() {
+  if (!CCRF.measurements.length) return;
+  const avg = Math.round(CCRF.measurements.reduce((a,m)=>a+m.fct,0)/CCRF.measurements.length);
+  const col = avg>=80?'#4ade80':avg>=70?'#fbbf24':'#f87171';
+  const bg  = avg>=80?'#0c3d2a':avg>=70?'#4a2a00':'#3a0a0b';
+  const b = $('ccfAvgBadge');
+  if (b) { b.textContent='Prom.: '+avg+'%'; b.style.color=col; b.style.background=bg; b.style.borderColor=col; }
+}
+
+/* ── Reset ciclo actual ── */
+function ccrfReset() {
+  if (!confirm('¿Reiniciar esta medición de 2 min?\n\nLos datos del ciclo actual se perderán.\nEl historial de mediciones anteriores se conserva.')) return;
+  clearInterval(CCRF.cdTicker); clearInterval(CCRF.statsTicker);
+  CCRF.mNum = Math.max(0, CCRF.mNum - 1); // revertir contador
+  CCRF.isComp=false; CCRF.compTotal=0; CCRF.curPauseStart=0;
+  CCRF.pauses=[]; CCRF.segments=[]; CCRF.shocks=0;
+  ccrfSetUI('idle');
+  ccrfUpdateChips();
+  logEvent('↺ FCT M' + (CCRF.mNum+1) + ': ciclo reiniciado', '');
+}
+
+/* ── Reset completo ── */
+function ccrfResetAll() {
+  if (!confirm('¿Reiniciar TODAS las mediciones FCT?\n\nSe borrarán los ' + CCRF.measurements.length + ' registros guardados.')) return;
+  clearInterval(CCRF.cdTicker); clearInterval(CCRF.statsTicker);
+  Object.assign(CCRF, {
+    state:'idle', mNum:0, measurements:[],
+    cycleStart:0, isComp:false, compStart:0, compTotal:0,
+    pauses:[], curPauseStart:0, shocks:0, segments:[]
+  });
+  const b = $('ccfAvgBadge');
+  if (b) { b.textContent='Sin mediciones'; b.style.color='var(--muted)'; b.style.background='var(--panel2)'; b.style.borderColor='var(--line)'; }
+  ccrfSetUI('idle'); ccrfUpdateChips(); ccrfUpdateBtns();
+  logEvent('↺ FCT: todas las mediciones reiniciadas', '');
+}
+
+/* ── Detalle de una medición ── */
+function ccrfShowDetail(num) {
+  const m = CCRF.measurements.find(x=>x.num===num); if (!m) return;
+  const col = m.fct>=80?'#4ade80':m.fct>=70?'#fbbf24':'#f87171';
+  $('sess_title').textContent = 'Medición ' + num + '/5 — Detalle FCT';
+  $('sess_body').innerHTML = `
+    <div style="text-align:center;padding:10px 0 12px;border-bottom:1px solid var(--line);margin-bottom:12px">
+      <div style="font-family:var(--mono);font-size:3.2rem;font-weight:800;color:${col}">${m.fct}%</div>
+      <div style="color:${col};font-weight:700">${m.fct>=80?'✓ Meta AHA cumplida':m.fct>=70?'⚠ Por debajo de la meta':'✗ Crítico'}</div>
+    </div>
+    <div class="kv small">
+      <div class="k">Duración del ciclo</div><div style="font-family:var(--mono)">2:00 (120 s)</div>
+      <div class="k">Con compresiones</div><div style="font-family:var(--mono);color:#4ade80">${ccrfFmt(m.cpSec)}</div>
+      <div class="k">Sin compresiones</div><div style="font-family:var(--mono);color:#f87171">${ccrfFmt(m.psSec)}</div>
+      <div class="k">N° de pausas</div><div style="font-family:var(--mono)">${m.pN}</div>
+      <div class="k">Pausa más larga</div><div style="font-family:var(--mono);color:${m.maxP>=10?'#f87171':m.maxP>=5?'#fbbf24':'#4ade80'}">${m.maxP>0?ccrfFmt(m.maxP)+' '+(m.maxP>=10?'⚠':m.maxP>=5?'△':'✓'):'--'}</div>
+      <div class="k">Promedio pausas</div><div style="font-family:var(--mono)">${m.avgP>0?ccrfFmt(m.avgP):'--'}</div>
+      <div class="k">Descargas</div><div style="font-family:var(--mono);color:var(--amber)">${m.shocks}</div>
+    </div>
+    <div class="disc" style="margin-top:12px;font-size:.8rem">FCT = ${m.cpSec}s ÷ 120s × 100 = ${m.fct}%</div>`;
+  $('sessModal').style.display = 'flex';
+}
+
+/* ── Resumen de todas las mediciones ── */
+function ccrfSummary() {
+  if (!CCRF.measurements.length) { alert('No hay mediciones completadas aún.'); return; }
+  const avg = Math.round(CCRF.measurements.reduce((a,m)=>a+m.fct,0)/CCRF.measurements.length);
+  const avgCol = avg>=80?'#4ade80':avg>=70?'#fbbf24':'#f87171';
+  const rows = CCRF.measurements.map(m => {
+    const col = m.fct>=80?'#4ade80':m.fct>=70?'#fbbf24':'#f87171';
+    const ico = m.fct>=80?'✓':m.fct>=70?'△':'✗';
+    return `<tr onclick="ccrfShowDetail(${m.num})" style="cursor:pointer" title="Ver detalle">
+      <td><b>M${m.num}</b></td>
+      <td style="font-family:var(--mono);font-size:1.05rem;font-weight:800;color:${col}">${m.fct}% ${ico}</td>
+      <td style="font-family:var(--mono)">${ccrfFmt(m.cpSec)}</td>
+      <td style="font-family:var(--mono);color:#f87171">${ccrfFmt(m.psSec)}</td>
+      <td style="font-family:var(--mono)">${m.pN}</td>
+      <td style="font-family:var(--mono);color:${m.maxP>=10?'#f87171':m.maxP>=5?'#fbbf24':'#4ade80'}">${m.maxP>0?ccrfFmt(m.maxP):' --'}</td>
+    </tr>`;
+  }).join('');
+
+  $('sess_title').textContent = '📊 Resumen FCT — Ciclos de 2 minutos';
+  $('sess_body').innerHTML = `
+    <div style="text-align:center;padding:14px 0 12px;border-bottom:1px solid var(--line);margin-bottom:14px">
+      <div style="font-size:.76rem;color:var(--muted);text-transform:uppercase;font-weight:700;margin-bottom:4px">FCT Promedio Global</div>
+      <div style="font-family:var(--mono);font-size:4rem;font-weight:800;color:${avgCol};line-height:1">${avg}%</div>
+      <div style="color:${avgCol};font-weight:700;font-family:var(--disp);margin-top:5px">${avg>=80?'✓ Meta AHA cumplida (≥80%)':avg>=70?'⚠ Por debajo de la meta':'✗ Crítico'}</div>
+      <div style="color:var(--muted);font-size:.8rem;margin-top:5px">Mediciones con FCT ≥80%: <b style="color:${avgCol}">${CCRF.measurements.filter(m=>m.fct>=80).length}/${CCRF.measurements.length}</b></div>
+    </div>
+    <table>
+      <tr><th>Medic.</th><th>FCT</th><th>Comp.</th><th>Sin comp.</th><th>Pausas</th><th>Max pausa</th></tr>
+      ${rows}
+    </table>
+    <p class="small muted" style="margin-top:8px">Toca cada fila para ver el detalle de esa medición.</p>
+    <div class="disc" style="margin-top:12px;font-size:.8rem">
+      FCT = tiempo con compresiones ÷ 120 s × 100.<br>
+      Meta AHA ≥80 %. Pausa ≤10 s. Pausa peri-descarga ≤5 s.<br>
+      <b>Material de apoyo educativo · EDUVESA · Verificar vs. Guías AHA/AAP 2025.</b>
+    </div>
+    <div class="row" style="margin-top:12px">
+      <button class="btn" onclick="ccrfExportPDF()">🖨️ Exportar PDF FCT</button>
+      <button class="btn ghost sm" onclick="$('sessModal').style.display='none'">Cerrar</button>
+    </div>`;
+  $('sessModal').style.display = 'flex';
+}
+
+/* ── Exportar PDF ── */
+function ccrfExportPDF() {
+  if (!CCRF.measurements.length) { alert('No hay mediciones para exportar.'); return; }
+  const avg = Math.round(CCRF.measurements.reduce((a,m)=>a+m.fct,0)/CCRF.measurements.length);
+  const avgColP = avg>=80?'#1a5c36':avg>=70?'#7a5c00':'#7a1e1e';
+  const logo = document.querySelector('.brand img')?document.querySelector('.brand img').src:'';
+  const sc = current?current.titulo:'—';
+  const st = $('ev_alumno')?$('ev_alumno').value:'—';
+  const ins = $('ev_instructor')?$('ev_instructor').value:'—';
+  const fecha = new Date().toLocaleDateString('es-MX',{year:'numeric',month:'long',day:'numeric'});
+  const rows = CCRF.measurements.map(m=>{
+    const ico = m.fct>=80?'✓':m.fct>=70?'△':'✗';
+    return `<tr><td><b>M${m.num}</b></td><td><b>${m.fct}% ${ico}</b></td><td>${ccrfFmt(m.cpSec)}</td><td>${ccrfFmt(m.psSec)}</td><td>${m.pN}</td><td>${m.maxP>0?ccrfFmt(m.maxP):' --'} ${m.maxP>=10?'⚠':m.maxP>=5?'△':m.maxP>0?'✓':''}</td></tr>`;
+  }).join('');
+  $('printContent').innerHTML=`
+    <div class="pr-hd">${logo?`<img src="${logo}" alt="EDUVESA">`:''}
+      <div style="text-align:right;font-size:9pt"><b>EDUVESA · Centro de Simulación PALS 2025</b><br>Reporte FCT — Ciclos de 2 min · Apoyo educativo · No oficial</div>
+    </div>
+    <h2>Reporte FCT: ${sc}</h2>
+    <table style="font-size:9pt;margin-bottom:10px"><tr><td><b>Fecha:</b> ${fecha}</td><td><b>Alumno:</b> ${st||'—'}</td><td><b>Instructor:</b> ${ins||'—'}</td></tr></table>
+    <div style="text-align:center;padding:10px;border:3px solid ${avgColP};border-radius:8px;margin-bottom:12px">
+      <div style="font-size:2.5rem;font-weight:800;color:${avgColP}">${avg}%</div>
+      <div style="color:${avgColP};font-weight:700">FCT Promedio — ${avg>=80?'✓ Meta AHA cumplida (≥80%)':avg>=70?'⚠ Por debajo de la meta':'✗ Crítico'}</div>
+    </div>
+    <table style="font-size:9pt"><tr><th>Medic.</th><th>FCT</th><th>Con comp.</th><th>Sin comp.</th><th>Pausas</th><th>Max pausa</th></tr>${rows}</table>
+    <div class="pr-disclaimer" style="margin-top:14px">
+      FCT = tiempo con compresiones ÷ 120 s × 100. Meta AHA ≥80 %. Pausa ≤10 s. Pre-descarga ≤5 s.
+      Material de apoyo educativo · EDUVESA · Verificar vs. Guías AHA/AAP 2025 y material oficial PALS 2025.
+    </div>`;
+  $('printview').style.display='block'; window.print(); setTimeout(()=>$('printview').style.display='none',700);
+}
+
+/* ── Integración con metrónomo ──
+   startMetro → ccrfOn() | stopMetro → ccrfOff() */
+
 /* ═══════════════════════════════════════════════════
    INICIALIZACIÓN
 ═══════════════════════════════════════════════════ */
@@ -2057,6 +2740,8 @@ function init(){
   requestAnimationFrame(rafLoop);
   // Refresh date fields
   ['rev1'].forEach(id=>{const el=$(id);if(el)el.textContent=today;});
+  ccrfUpdateChips();
+  ccrfSetState('idle');
 }
 document.addEventListener('DOMContentLoaded',init);
 </script>
